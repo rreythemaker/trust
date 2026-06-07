@@ -1,0 +1,1 @@
+Use https://github.com/Endylus/Token-Joiner for making the tokens join if there aren't any tokens ask admin to put tokens there by dming him
